@@ -1,0 +1,10 @@
+{
+  "name": "pi-opencode-go-models",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Refresh all OpenCode Go models from the live roster on every pi startup",
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
